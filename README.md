@@ -1,8 +1,8 @@
 # The Clockmaker's Vault 🕰
 
 [![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/lan6523003/clockmakers-vault/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/lan6523003/clockmakers-vault/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/lan6523003/clockmakers-vault-2/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/lan6523003/clockmakers-vault-2/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 A single-frame escape room in the browser. The clockmaker's vault door has **three locks** — a brass key, a 3-digit keypad, and symbol dials — and every clue is hiding in plain sight: a stopped clock, a painting, a heavy rug, a locked drawer. Escape before the 5-minute timer seals the vault.
 
